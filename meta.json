@@ -1,0 +1,4226 @@
+{
+  "set": 19,
+  "patch": "19.1c",
+  "date": "2026-12-13",
+  "comps": [
+    {
+      "name": "Juggernaut Ashe",
+      "zh": "艾希｜重抽",
+      "units": [
+        "Ashe",
+        "Annie",
+        "Lulu",
+        "Taric",
+        "Zac",
+        "Syndra",
+        "Ziggs",
+        "Yorick"
+      ],
+      "level": 6,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Juggernaut Ashe",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Ashe",
+            "Annie",
+            "Lulu",
+            "Taric",
+            "Zac",
+            "Syndra",
+            "Ziggs",
+            "Yorick"
+          ],
+          "level": 6,
+          "stats": {
+            "avg": 4.13,
+            "top": 58.82,
+            "win": 9.71,
+            "pick": 0.2
+          }
+        },
+        {
+          "site": "TFTactics",
+          "name": "Beach Pop Swiftstrikers",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "S",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Taric",
+            "Ziggs",
+            "Annie",
+            "Ashe",
+            "Lulu",
+            "Syndra",
+            "Yorick",
+            "Zac"
+          ],
+          "level": 6,
+          "stats": {}
+        }
+      ],
+      "avg": 4.13,
+      "top": 58.82,
+      "win": 9.71,
+      "pick": 0.2,
+      "related": [
+        {
+          "site": "TFT Flow",
+          "url": "https://tftflow.com/tier-list/",
+          "grade": "S+",
+          "condition": "Titanic Hydra",
+          "patch": "19.1c",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "name": "Classical Jhin",
+      "zh": "燼｜速升",
+      "units": [
+        "Jhin",
+        "Thresh",
+        "Vladimir",
+        "Mel",
+        "Galio",
+        "K'Sante",
+        "Nasus",
+        "Lucian",
+        "Smeech"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Classical Jhin",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Jhin",
+            "Thresh",
+            "Vladimir",
+            "Mel",
+            "Galio",
+            "K'Sante",
+            "Nasus",
+            "Lucian",
+            "Smeech"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 4.25,
+            "top": 54.44,
+            "win": 14.63,
+            "pick": 0.81
+          }
+        }
+      ],
+      "avg": 4.25,
+      "top": 54.44,
+      "win": 14.63,
+      "pick": 0.81,
+      "related": [
+        {
+          "site": "TFT Flow",
+          "url": "https://tftflow.com/tier-list/",
+          "grade": "OP",
+          "condition": "Blighting Jewel",
+          "patch": "19.1c",
+          "date": "2026-12-13"
+        },
+        {
+          "site": "TFT Flow",
+          "url": "https://tftflow.com/tier-list/",
+          "grade": "S+",
+          "condition": "Gold Collector",
+          "patch": "19.1c",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "name": "Swiftstriker Kayle",
+      "zh": "凱爾｜速升",
+      "units": [
+        "Kayle",
+        "Yorick",
+        "Mel",
+        "Locke",
+        "Galio",
+        "Bard",
+        "Swain",
+        "Olaf",
+        "Smeech"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Swiftstriker Kayle",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Kayle",
+            "Yorick",
+            "Mel",
+            "Locke",
+            "Galio",
+            "Bard",
+            "Swain",
+            "Olaf",
+            "Smeech"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 4.26,
+            "top": 55.61,
+            "win": 9.3,
+            "pick": 0.48
+          }
+        }
+      ],
+      "avg": 4.26,
+      "top": 55.61,
+      "win": 9.3,
+      "pick": 0.48
+    },
+    {
+      "name": "Hyperpop Ziggs",
+      "zh": "希格斯｜重抽",
+      "units": [
+        "Ziggs",
+        "Kobuko",
+        "Seraphine",
+        "Teemo",
+        "Lulu",
+        "Tristana",
+        "Garen",
+        "Swain"
+      ],
+      "level": 5,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Hyperpop Ziggs",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Ziggs",
+            "Kobuko",
+            "Seraphine",
+            "Teemo",
+            "Lulu",
+            "Tristana",
+            "Garen",
+            "Swain"
+          ],
+          "level": 5,
+          "stats": {
+            "avg": 4.34,
+            "top": 51.94,
+            "win": 18.5,
+            "pick": 0.36
+          }
+        },
+        {
+          "site": "TFTactics",
+          "name": "Hyperpop Arcanists",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Kobuko",
+            "Ziggs",
+            "Lulu",
+            "Seraphine",
+            "Tristana",
+            "Swain",
+            "Garen",
+            "Teemo"
+          ],
+          "level": 5,
+          "stats": {}
+        }
+      ],
+      "avg": 4.34,
+      "top": 51.94,
+      "win": 18.5,
+      "pick": 0.36
+    },
+    {
+      "name": "Juggernaut Draven/Kai'Sa",
+      "zh": "達瑞文／凱莎｜重抽",
+      "units": [
+        "Draven",
+        "Kai'Sa",
+        "Braum",
+        "Yorick",
+        "Gragas",
+        "Gnar",
+        "Olaf"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Juggernaut Draven/Kai'Sa",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Draven",
+            "Kai'Sa",
+            "Braum",
+            "Yorick",
+            "Gragas",
+            "Gnar",
+            "Olaf"
+          ],
+          "level": 7,
+          "stats": {
+            "avg": 4.36,
+            "top": 52.1,
+            "win": 14.01,
+            "pick": 0.05
+          }
+        }
+      ],
+      "avg": 4.36,
+      "top": 52.1,
+      "win": 14.01,
+      "pick": 0.05
+    },
+    {
+      "name": "Slayer Viego",
+      "zh": "維爾戈｜重抽",
+      "units": [
+        "Viego",
+        "Briar",
+        "Amumu",
+        "Yasuo",
+        "Yone",
+        "Camille",
+        "Kayn"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Slayer Viego",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Viego",
+            "Briar",
+            "Amumu",
+            "Yasuo",
+            "Yone",
+            "Camille",
+            "Kayn"
+          ],
+          "level": 7,
+          "stats": {
+            "avg": 4.36,
+            "top": 52.03,
+            "win": 11.71,
+            "pick": 0.14
+          }
+        }
+      ],
+      "avg": 4.36,
+      "top": 52.03,
+      "win": 11.71,
+      "pick": 0.14
+    },
+    {
+      "name": "Bodyguard Jax",
+      "zh": "賈克斯｜重抽",
+      "units": [
+        "Jax",
+        "Seraphine",
+        "Nasus",
+        "Kennen",
+        "Lillia",
+        "Leona",
+        "K'Sante",
+        "Vi"
+      ],
+      "level": 6,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Bodyguard Jax",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Jax",
+            "Seraphine",
+            "Nasus",
+            "Kennen",
+            "Lillia",
+            "Leona",
+            "K'Sante",
+            "Vi"
+          ],
+          "level": 6,
+          "stats": {
+            "avg": 4.36,
+            "top": 51.47,
+            "win": 18.21,
+            "pick": 0.45
+          }
+        },
+        {
+          "site": "TFTactics",
+          "name": "EDM Bodyguards",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "S",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Kennen",
+            "Lillia",
+            "Nasus",
+            "Jax",
+            "Seraphine",
+            "K'Sante",
+            "Leona",
+            "Vi"
+          ],
+          "level": 6,
+          "stats": {}
+        }
+      ],
+      "avg": 4.36,
+      "top": 51.47,
+      "win": 18.21,
+      "pick": 0.45,
+      "related": [
+        {
+          "site": "TFT Flow",
+          "url": "https://tftflow.com/tier-list/",
+          "grade": "S+",
+          "condition": "Bodyguard Emblem；Jax Seraphine Reroll 相關路線",
+          "patch": "19.1c",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "name": "Renegade Qiyana",
+      "zh": "姬亞娜｜重抽",
+      "units": [
+        "Qiyana",
+        "Gragas",
+        "Evelynn",
+        "Graves",
+        "Ekko",
+        "K'Sante",
+        "Kennen"
+      ],
+      "level": 6,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Renegade Qiyana",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Qiyana",
+            "Gragas",
+            "Evelynn",
+            "Graves",
+            "Ekko",
+            "K'Sante",
+            "Kennen"
+          ],
+          "level": 6,
+          "stats": {
+            "avg": 4.38,
+            "top": 52.49,
+            "win": 11.79,
+            "pick": 0.29
+          }
+        }
+      ],
+      "avg": 4.38,
+      "top": 52.49,
+      "win": 11.79,
+      "pick": 0.29
+    },
+    {
+      "name": "Pentakill Kayle",
+      "zh": "五殺凱爾｜速升",
+      "units": [
+        "Kayle",
+        "Yorick",
+        "Mordekaiser",
+        "Locke",
+        "Viego",
+        "Swain",
+        "Karthus",
+        "Gnar",
+        "Olaf"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Pentakill Kayle",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Kayle",
+            "Yorick",
+            "Mordekaiser",
+            "Locke",
+            "Viego",
+            "Swain",
+            "Karthus",
+            "Gnar",
+            "Olaf"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 4.42,
+            "top": 51.3,
+            "win": 10.84,
+            "pick": 0.21
+          }
+        }
+      ],
+      "avg": 4.42,
+      "top": 51.3,
+      "win": 10.84,
+      "pick": 0.21
+    },
+    {
+      "name": "Juggernaut Vayne",
+      "zh": "汎｜速升",
+      "units": [
+        "Vayne",
+        "Graves",
+        "Zac",
+        "Pyke",
+        "Twisted Fate",
+        "Yorick",
+        "Gnar",
+        "Olaf",
+        "Taric"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Juggernaut Vayne",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Vayne",
+            "Graves",
+            "Zac",
+            "Pyke",
+            "Twisted Fate",
+            "Yorick",
+            "Gnar",
+            "Olaf",
+            "Taric"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 4.43,
+            "top": 52.72,
+            "win": 8.88,
+            "pick": 0.71
+          }
+        }
+      ],
+      "avg": 4.43,
+      "top": 52.72,
+      "win": 8.88,
+      "pick": 0.71
+    },
+    {
+      "name": "Jazz Jinx",
+      "zh": "吉茵珂絲｜速升",
+      "units": [
+        "Jinx",
+        "Shyvana",
+        "Mel",
+        "Yuumi",
+        "Smeech",
+        "Galio",
+        "Braum",
+        "Lucian",
+        "Annie"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Jazz Jinx",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Jinx",
+            "Shyvana",
+            "Mel",
+            "Yuumi",
+            "Smeech",
+            "Galio",
+            "Braum",
+            "Lucian",
+            "Annie"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 4.45,
+            "top": 51.47,
+            "win": 8.82,
+            "pick": 0.22
+          }
+        }
+      ],
+      "avg": 4.45,
+      "top": 51.47,
+      "win": 8.82,
+      "pick": 0.22
+    },
+    {
+      "name": "Prodigy Malzahar",
+      "zh": "馬爾札哈｜重抽",
+      "units": [
+        "Malzahar",
+        "Amumu",
+        "Alune",
+        "Ekko",
+        "Braum",
+        "Lux",
+        "Neeko"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Prodigy Malzahar",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Malzahar",
+            "Amumu",
+            "Alune",
+            "Ekko",
+            "Braum",
+            "Lux",
+            "Neeko"
+          ],
+          "level": 7,
+          "stats": {
+            "avg": 4.47,
+            "top": 49.86,
+            "win": 12.44,
+            "pick": 0.13
+          }
+        }
+      ],
+      "avg": 4.47,
+      "top": 49.86,
+      "win": 12.44,
+      "pick": 0.13
+    },
+    {
+      "name": "Arcanist Aurora",
+      "zh": "奧蘿拉｜速升",
+      "units": [
+        "Aurora",
+        "Alistar",
+        "Locke",
+        "Mel",
+        "Pyke",
+        "Galio",
+        "Bard",
+        "Swain"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Arcanist Aurora",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Aurora",
+            "Alistar",
+            "Locke",
+            "Mel",
+            "Pyke",
+            "Galio",
+            "Bard",
+            "Swain"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 4.49,
+            "top": 51.83,
+            "win": 10.74,
+            "pick": 0.31
+          }
+        },
+        {
+          "site": "TFTactics",
+          "name": "Jazz Renegades",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Bard",
+            "Galio",
+            "Swain",
+            "Alistar",
+            "Aurora",
+            "Locke",
+            "Mel",
+            "Pyke"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ],
+      "avg": 4.49,
+      "top": 51.83,
+      "win": 10.74,
+      "pick": 0.31,
+      "related": [
+        {
+          "site": "Mobalytics",
+          "url": "https://mobalytics.gg/tft/guides/best-tft-comps",
+          "grade": "S",
+          "condition": "Backline Bangers；核心 Locke/Aurora/Alistar/Pyke",
+          "patch": "19.1c",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "name": "Heartsteel Ahri",
+      "zh": "阿璃｜速升",
+      "units": [
+        "Ahri",
+        "Garen",
+        "Alune",
+        "Leona",
+        "Yone",
+        "Malzahar",
+        "K'Sante",
+        "Viego"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Heartsteel Ahri",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Ahri",
+            "Garen",
+            "Alune",
+            "Leona",
+            "Yone",
+            "Malzahar",
+            "K'Sante",
+            "Viego"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 4.49,
+            "top": 50.62,
+            "win": 11.1,
+            "pick": 0.61
+          }
+        }
+      ],
+      "avg": 4.49,
+      "top": 50.62,
+      "win": 11.1,
+      "pick": 0.61,
+      "related": [
+        {
+          "site": "Mobalytics",
+          "url": "https://mobalytics.gg/tft/guides/best-tft-comps",
+          "grade": "A",
+          "condition": "Fox in the Spotlight；核心 Ahri/Alune/Garen/Yone",
+          "patch": "19.1c",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "name": "Arcanist Bard",
+      "zh": "巴德｜重抽",
+      "units": [
+        "Bard",
+        "Amumu",
+        "Mel",
+        "Swain",
+        "Galio",
+        "K'Sante",
+        "Jax"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Arcanist Bard",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Bard",
+            "Amumu",
+            "Mel",
+            "Swain",
+            "Galio",
+            "K'Sante",
+            "Jax"
+          ],
+          "level": 7,
+          "stats": {
+            "avg": 4.49,
+            "top": 50.39,
+            "win": 10.08,
+            "pick": 0.03
+          }
+        }
+      ],
+      "avg": 4.49,
+      "top": 50.39,
+      "win": 10.08,
+      "pick": 0.03
+    },
+    {
+      "name": "Ionic Spark Jinx",
+      "zh": "吉茵珂絲｜速升",
+      "units": [
+        "Jinx",
+        "Shyvana",
+        "Gwen",
+        "Miss Fortune",
+        "Leona",
+        "Tibbers",
+        "Annie",
+        "Aurora",
+        "Elise"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Ionic Spark Jinx",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Jinx",
+            "Shyvana",
+            "Gwen",
+            "Miss Fortune",
+            "Leona",
+            "Tibbers",
+            "Annie",
+            "Aurora",
+            "Elise"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 4.5,
+            "top": 48.31,
+            "win": 12.67,
+            "pick": 0.24
+          }
+        }
+      ],
+      "avg": 4.5,
+      "top": 48.31,
+      "win": 12.67,
+      "pick": 0.24
+    },
+    {
+      "name": "Illbeats Draven",
+      "zh": "達瑞文｜重抽",
+      "units": [
+        "Draven",
+        "Kai'Sa",
+        "Braum",
+        "Vayne",
+        "Illaoi",
+        "Olaf",
+        "Swain"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Illbeats Draven",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Draven",
+            "Kai'Sa",
+            "Braum",
+            "Vayne",
+            "Illaoi",
+            "Olaf",
+            "Swain"
+          ],
+          "level": 7,
+          "stats": {
+            "avg": 4.54,
+            "top": 48.55,
+            "win": 14.53,
+            "pick": 0.14
+          }
+        }
+      ],
+      "avg": 4.54,
+      "top": 48.55,
+      "win": 14.53,
+      "pick": 0.14,
+      "related": [
+        {
+          "site": "TFT Flow",
+          "url": "https://tftflow.com/tier-list/",
+          "grade": "OP",
+          "condition": "Titanic Hydra",
+          "patch": "19.1c",
+          "date": "2026-12-13"
+        },
+        {
+          "site": "Mobalytics",
+          "url": "https://mobalytics.gg/tft/guides/best-tft-comps",
+          "grade": "S",
+          "condition": "Draven n Bass；核心 Draven/Kai’Sa/Braum",
+          "patch": "19.1c",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "name": "Beach Pop Taliyah/Graves",
+      "zh": "塔莉雅／葛雷夫｜速升",
+      "units": [
+        "Taliyah",
+        "Graves",
+        "Zac",
+        "Yuumi",
+        "Pyke",
+        "Renekton",
+        "Illaoi",
+        "Zoe",
+        "Taric"
+      ],
+      "level": 9,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Beach Pop Taliyah/Graves",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Taliyah",
+            "Graves",
+            "Zac",
+            "Yuumi",
+            "Pyke",
+            "Renekton",
+            "Illaoi",
+            "Zoe",
+            "Taric"
+          ],
+          "level": 9,
+          "stats": {
+            "avg": 4.57,
+            "top": 48.93,
+            "win": 9.54,
+            "pick": 0.13
+          }
+        }
+      ],
+      "avg": 4.57,
+      "top": 48.93,
+      "win": 9.54,
+      "pick": 0.13
+    },
+    {
+      "name": "Beach Pop Graves",
+      "zh": "葛雷夫｜速升",
+      "units": [
+        "Graves",
+        "Zac",
+        "Taliyah",
+        "Pyke",
+        "Nunu & Willump",
+        "Renekton",
+        "Taric",
+        "Syndra",
+        "Zoe"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Beach Pop Graves",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Graves",
+            "Zac",
+            "Taliyah",
+            "Pyke",
+            "Nunu & Willump",
+            "Renekton",
+            "Taric",
+            "Syndra",
+            "Zoe"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 4.61,
+            "top": 48.75,
+            "win": 8.55,
+            "pick": 0.01
+          }
+        }
+      ],
+      "avg": 4.61,
+      "top": 48.75,
+      "win": 8.55,
+      "pick": 0.01
+    },
+    {
+      "name": "Juggernaut Graves/Kayle",
+      "zh": "葛雷夫／凱爾｜速升",
+      "units": [
+        "Graves",
+        "Kayle",
+        "Zac",
+        "Pyke",
+        "Locke",
+        "Yorick",
+        "Olaf",
+        "Taric"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Juggernaut Graves/Kayle",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Graves",
+            "Kayle",
+            "Zac",
+            "Pyke",
+            "Locke",
+            "Yorick",
+            "Olaf",
+            "Taric"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 4.65,
+            "top": 48.05,
+            "win": 8.15,
+            "pick": 0.02
+          }
+        },
+        {
+          "site": "TFTactics",
+          "name": "Rock Swiftstrikers",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Olaf",
+            "Taric",
+            "Graves",
+            "Kayle",
+            "Locke",
+            "Yorick",
+            "Zac",
+            "Pyke"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ],
+      "avg": 4.65,
+      "top": 48.05,
+      "win": 8.15,
+      "pick": 0.02
+    },
+    {
+      "name": "Renegade Graves",
+      "zh": "葛雷夫｜速升",
+      "units": [
+        "Graves",
+        "Aurora",
+        "Pyke",
+        "Evelynn",
+        "Qiyana",
+        "Leona",
+        "Shyvana",
+        "Samira"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Renegade Graves",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Graves",
+            "Aurora",
+            "Pyke",
+            "Evelynn",
+            "Qiyana",
+            "Leona",
+            "Shyvana",
+            "Samira"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 4.67,
+            "top": 47.01,
+            "win": 11.99,
+            "pick": 0.03
+          }
+        }
+      ],
+      "avg": 4.67,
+      "top": 47.01,
+      "win": 11.99,
+      "pick": 0.03
+    },
+    {
+      "name": "K/DA Neeko",
+      "zh": "妮可｜重抽",
+      "units": [
+        "Neeko",
+        "Gragas",
+        "Seraphine",
+        "Evelynn",
+        "Lillia",
+        "Akali",
+        "Leona",
+        "Ekko"
+      ],
+      "level": 5,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "K/DA Neeko",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Neeko",
+            "Gragas",
+            "Seraphine",
+            "Evelynn",
+            "Lillia",
+            "Akali",
+            "Leona",
+            "Ekko"
+          ],
+          "level": 5,
+          "stats": {
+            "avg": 4.69,
+            "top": 46.1,
+            "win": 15.59,
+            "pick": 0.28
+          }
+        }
+      ],
+      "avg": 4.69,
+      "top": 46.1,
+      "win": 15.59,
+      "pick": 0.28,
+      "related": [
+        {
+          "site": "Mobalytics",
+          "url": "https://mobalytics.gg/tft/guides/best-tft-comps",
+          "grade": "S",
+          "condition": "K/DA Rising Stars；核心 Neeko/Gragas/Seraphine/Akali",
+          "patch": "19.1c",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "name": "Juggernaut Yuumi",
+      "zh": "悠咪｜速升",
+      "units": [
+        "Yuumi",
+        "Zac",
+        "Taliyah",
+        "Yorick",
+        "Braum",
+        "Annie",
+        "Taric",
+        "Vi",
+        "Mel"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Juggernaut Yuumi",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Yuumi",
+            "Zac",
+            "Taliyah",
+            "Yorick",
+            "Braum",
+            "Annie",
+            "Taric",
+            "Vi",
+            "Mel"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 4.74,
+            "top": 45.2,
+            "win": 9.23,
+            "pick": 0.01
+          }
+        }
+      ],
+      "avg": 4.74,
+      "top": 45.2,
+      "win": 9.23,
+      "pick": 0.01
+    },
+    {
+      "name": "Prodigy Malzahar (雙重配置)",
+      "zh": "馬爾札哈／阿姆姆雙重配置｜重抽",
+      "units": [
+        "Malzahar",
+        "Malzahar",
+        "Amumu",
+        "Amumu",
+        "Alune",
+        "Ekko",
+        "Lux",
+        "Braum",
+        "Neeko"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Prodigy Malzahar (雙重配置)",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Malzahar",
+            "Malzahar",
+            "Amumu",
+            "Amumu",
+            "Alune",
+            "Ekko",
+            "Lux",
+            "Braum",
+            "Neeko"
+          ],
+          "level": 7,
+          "stats": {
+            "avg": 4.75,
+            "top": 44.41,
+            "win": 12.16,
+            "pick": 0.01
+          }
+        }
+      ],
+      "avg": 4.75,
+      "top": 44.41,
+      "win": 12.16,
+      "pick": 0.01
+    },
+    {
+      "name": "K/DA Draven/Kai'Sa",
+      "zh": "達瑞文／凱莎｜重抽",
+      "units": [
+        "Draven",
+        "Kai'Sa",
+        "Braum",
+        "Leona",
+        "Gragas",
+        "Samira",
+        "Lillia"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "K/DA Draven/Kai'Sa",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Draven",
+            "Kai'Sa",
+            "Braum",
+            "Leona",
+            "Gragas",
+            "Samira",
+            "Lillia"
+          ],
+          "level": 7,
+          "stats": {
+            "avg": 4.81,
+            "top": 43.61,
+            "win": 11.36,
+            "pick": 0.02
+          }
+        }
+      ],
+      "avg": 4.81,
+      "top": 43.61,
+      "win": 11.36,
+      "pick": 0.02
+    },
+    {
+      "name": "Swiftstriker Zeri",
+      "zh": "婕莉｜速升",
+      "units": [
+        "Zeri",
+        "Dr. Mundo",
+        "Nunu & Willump",
+        "Vi",
+        "Leona",
+        "Galio",
+        "Bard",
+        "Jax",
+        "Gragas"
+      ],
+      "level": 9,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Swiftstriker Zeri",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Zeri",
+            "Dr. Mundo",
+            "Nunu & Willump",
+            "Vi",
+            "Leona",
+            "Galio",
+            "Bard",
+            "Jax",
+            "Gragas"
+          ],
+          "level": 9,
+          "stats": {
+            "avg": 4.87,
+            "top": 41.56,
+            "win": 15.25,
+            "pick": 0.31
+          }
+        }
+      ],
+      "avg": 4.87,
+      "top": 41.56,
+      "win": 15.25,
+      "pick": 0.31
+    },
+    {
+      "name": "Arcanist Vayne",
+      "zh": "汎｜速升",
+      "units": [
+        "Vayne",
+        "Rell",
+        "Pyke",
+        "Vladimir",
+        "Smeech",
+        "Yone",
+        "Galio",
+        "Swain",
+        "Samira"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Arcanist Vayne",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Vayne",
+            "Rell",
+            "Pyke",
+            "Vladimir",
+            "Smeech",
+            "Yone",
+            "Galio",
+            "Swain",
+            "Samira"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 4.9,
+            "top": 40.66,
+            "win": 10.9,
+            "pick": 0.02
+          }
+        }
+      ],
+      "avg": 4.9,
+      "top": 40.66,
+      "win": 10.9,
+      "pick": 0.02
+    },
+    {
+      "name": "True Damage Yasuo",
+      "zh": "犽宿｜速升",
+      "units": [
+        "Yasuo",
+        "Ekko",
+        "Akali",
+        "Yone",
+        "Senna",
+        "Kennen",
+        "Dr. Mundo",
+        "Miss Fortune",
+        "Leona"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "True Damage Yasuo",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Yasuo",
+            "Ekko",
+            "Akali",
+            "Yone",
+            "Senna",
+            "Kennen",
+            "Dr. Mundo",
+            "Miss Fortune",
+            "Leona"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 4.95,
+            "top": 40.6,
+            "win": 10.25,
+            "pick": 0.03
+          }
+        }
+      ],
+      "avg": 4.95,
+      "top": 40.6,
+      "win": 10.25,
+      "pick": 0.03
+    },
+    {
+      "name": "Encore Ezreal",
+      "zh": "伊澤瑞爾｜重抽",
+      "units": [
+        "Ezreal",
+        "Lucian",
+        "Nasus",
+        "K'Sante",
+        "Yuumi",
+        "Jhin",
+        "Galio",
+        "Sett"
+      ],
+      "level": 6,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Encore Ezreal",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Ezreal",
+            "Lucian",
+            "Nasus",
+            "K'Sante",
+            "Yuumi",
+            "Jhin",
+            "Galio",
+            "Sett"
+          ],
+          "level": 6,
+          "stats": {
+            "avg": 4.98,
+            "top": 40.58,
+            "win": 3.61,
+            "pick": 0.02
+          }
+        }
+      ],
+      "avg": 4.98,
+      "top": 40.58,
+      "win": 3.61,
+      "pick": 0.02
+    },
+    {
+      "name": "Heartsteel Aphelios/Alune",
+      "zh": "亞菲利歐／亞盧妮｜速升",
+      "units": [
+        "Aphelios",
+        "Alune",
+        "Yone",
+        "Leona",
+        "Dr. Mundo",
+        "K'Sante",
+        "Ezreal",
+        "Sett",
+        "Kayn"
+      ],
+      "level": 9,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Heartsteel Aphelios/Alune",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Aphelios",
+            "Alune",
+            "Yone",
+            "Leona",
+            "Dr. Mundo",
+            "K'Sante",
+            "Ezreal",
+            "Sett",
+            "Kayn"
+          ],
+          "level": 9,
+          "stats": {
+            "avg": 5.05,
+            "top": 39.05,
+            "win": 6.61,
+            "pick": 0.11
+          }
+        }
+      ],
+      "avg": 5.05,
+      "top": 39.05,
+      "win": 6.61,
+      "pick": 0.11
+    },
+    {
+      "name": "Jazz Zeri",
+      "zh": "婕莉｜速升",
+      "units": [
+        "Zeri",
+        "Rell",
+        "Vladimir",
+        "Galio",
+        "Bard",
+        "Swain",
+        "K'Sante",
+        "Nasus",
+        "Smeech"
+      ],
+      "level": 9,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Jazz Zeri",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Zeri",
+            "Rell",
+            "Vladimir",
+            "Galio",
+            "Bard",
+            "Swain",
+            "K'Sante",
+            "Nasus",
+            "Smeech"
+          ],
+          "level": 9,
+          "stats": {
+            "avg": 5.08,
+            "top": 37.32,
+            "win": 12.04,
+            "pick": 0.02
+          }
+        }
+      ],
+      "avg": 5.08,
+      "top": 37.32,
+      "win": 12.04,
+      "pick": 0.02
+    },
+    {
+      "name": "R&B Sona",
+      "zh": "索娜｜速升",
+      "units": [
+        "Sona",
+        "Rell",
+        "Mel",
+        "Dr. Mundo",
+        "Leona",
+        "Galio",
+        "Swain",
+        "K'Sante",
+        "Garen"
+      ],
+      "level": 9,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "R&B Sona",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Sona",
+            "Rell",
+            "Mel",
+            "Dr. Mundo",
+            "Leona",
+            "Galio",
+            "Swain",
+            "K'Sante",
+            "Garen"
+          ],
+          "level": 9,
+          "stats": {
+            "avg": 5.15,
+            "top": 35.3,
+            "win": 15.03,
+            "pick": 0.01
+          }
+        }
+      ],
+      "avg": 5.15,
+      "top": 35.3,
+      "win": 15.03,
+      "pick": 0.01
+    },
+    {
+      "name": "Encore Xayah",
+      "zh": "剎雅｜速升",
+      "units": [
+        "Xayah",
+        "Yuumi",
+        "Wukong",
+        "Rell",
+        "Yone",
+        "Galio",
+        "Lucian",
+        "Illaoi",
+        "Smeech"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Encore Xayah",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Xayah",
+            "Yuumi",
+            "Wukong",
+            "Rell",
+            "Yone",
+            "Galio",
+            "Lucian",
+            "Illaoi",
+            "Smeech"
+          ],
+          "level": 8,
+          "stats": {
+            "avg": 5.15,
+            "top": 37.79,
+            "win": 8.15,
+            "pick": 0.01
+          }
+        }
+      ],
+      "avg": 5.15,
+      "top": 37.79,
+      "win": 8.15,
+      "pick": 0.01
+    },
+    {
+      "name": "K/DA Ahri",
+      "zh": "阿璃｜重抽",
+      "units": [
+        "Ahri",
+        "Leona",
+        "Akali",
+        "Evelynn",
+        "Neeko",
+        "Lillia",
+        "Gragas",
+        "Kai'Sa"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "K/DA Ahri",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Ahri",
+            "Leona",
+            "Akali",
+            "Evelynn",
+            "Neeko",
+            "Lillia",
+            "Gragas",
+            "Kai'Sa"
+          ],
+          "level": 7,
+          "stats": {
+            "avg": 5.55,
+            "top": 29.06,
+            "win": 4.49,
+            "pick": 0.03
+          }
+        }
+      ],
+      "avg": 5.55,
+      "top": 29.06,
+      "win": 4.49,
+      "pick": 0.03
+    },
+    {
+      "name": "Jazz Miss Fortune",
+      "zh": "好運姐｜速升",
+      "units": [
+        "Miss Fortune",
+        "Dr. Mundo",
+        "Leona",
+        "Galio",
+        "Bard",
+        "Lucian",
+        "Nunu & Willump",
+        "Vi",
+        "Jax"
+      ],
+      "level": 9,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://op.gg/tft/meta-trends/comps",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "OP.GG",
+          "name": "Jazz Miss Fortune",
+          "url": "https://op.gg/tft/meta-trends/comps",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "全球／白金以上；原站選取率",
+          "units": [
+            "Miss Fortune",
+            "Dr. Mundo",
+            "Leona",
+            "Galio",
+            "Bard",
+            "Lucian",
+            "Nunu & Willump",
+            "Vi",
+            "Jax"
+          ],
+          "level": 9,
+          "stats": {
+            "avg": 5.97,
+            "top": 22.54,
+            "win": 7.99,
+            "pick": 0.02
+          }
+        }
+      ],
+      "avg": 5.97,
+      "top": 22.54,
+      "win": 7.99,
+      "pick": 0.02
+    },
+    {
+      "name": "Beach Pop Juggernauts",
+      "zh": "海灘流行重裝｜速升",
+      "units": [
+        "Olaf",
+        "Taric",
+        "Graves",
+        "Vayne",
+        "Yorick",
+        "Zac",
+        "Pyke",
+        "Twisted Fate"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Beach Pop Juggernauts",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "S",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Olaf",
+            "Taric",
+            "Graves",
+            "Vayne",
+            "Yorick",
+            "Zac",
+            "Pyke",
+            "Twisted Fate"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Classical Encore",
+      "zh": "古典燼｜速升",
+      "units": [
+        "Lucian",
+        "Nasus",
+        "Galio",
+        "K'Sante",
+        "Jhin",
+        "Mel",
+        "Thresh",
+        "Vladimir"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Classical Encore",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "S",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Lucian",
+            "Nasus",
+            "Galio",
+            "K'Sante",
+            "Jhin",
+            "Mel",
+            "Thresh",
+            "Vladimir"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Pentakill Swiftstrikers",
+      "zh": "五殺凱爾｜速升",
+      "units": [
+        "Olaf",
+        "Bard",
+        "Galio",
+        "Swain",
+        "Kayle",
+        "Locke",
+        "Mel",
+        "Yorick"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Pentakill Swiftstrikers",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "S",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Olaf",
+            "Bard",
+            "Galio",
+            "Swain",
+            "Kayle",
+            "Locke",
+            "Mel",
+            "Yorick"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Choreography Slayers",
+      "zh": "舞蹈維爾戈｜重抽",
+      "units": [
+        "Kayn",
+        "Camille",
+        "Amumu",
+        "Briar",
+        "Viego",
+        "Yasuo",
+        "Yone",
+        "Nidalee"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Choreography Slayers",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Kayn",
+            "Camille",
+            "Amumu",
+            "Briar",
+            "Viego",
+            "Yasuo",
+            "Yone",
+            "Nidalee"
+          ],
+          "level": 7,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "KDA Prodigies",
+      "zh": "K/DA 妮可｜重抽",
+      "units": [
+        "Lillia",
+        "Neeko",
+        "Gragas",
+        "Seraphine",
+        "Ekko",
+        "Evelynn",
+        "Leona",
+        "Akali KDA"
+      ],
+      "level": 5,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "KDA Prodigies",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Lillia",
+            "Neeko",
+            "Gragas",
+            "Seraphine",
+            "Ekko",
+            "Evelynn",
+            "Leona",
+            "Akali KDA"
+          ],
+          "level": 5,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Synthwave Choreographers",
+      "zh": "合成波阿璃｜速升",
+      "units": [
+        "Lucian",
+        "Galio",
+        "K'Sante",
+        "Swain",
+        "Ahri",
+        "Garen",
+        "Leona",
+        "Mel"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Synthwave Choreographers",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Lucian",
+            "Galio",
+            "K'Sante",
+            "Swain",
+            "Ahri",
+            "Garen",
+            "Leona",
+            "Mel"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Beach Pop Choreographers",
+      "zh": "海灘舞者｜重抽",
+      "units": [
+        "Taric",
+        "Viego",
+        "Syndra",
+        "Ahri",
+        "Garen",
+        "Yone",
+        "Zac",
+        "Nidalee"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Beach Pop Choreographers",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Taric",
+            "Viego",
+            "Syndra",
+            "Ahri",
+            "Garen",
+            "Yone",
+            "Zac",
+            "Nidalee"
+          ],
+          "level": 7,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Beach Pop Renegades",
+      "zh": "海灘葛雷夫｜速升",
+      "units": [
+        "Taric",
+        "Illaoi",
+        "Renekton",
+        "Graves",
+        "Yuumi",
+        "Zac",
+        "Pyke",
+        "Taliyah"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Beach Pop Renegades",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Taric",
+            "Illaoi",
+            "Renekton",
+            "Graves",
+            "Yuumi",
+            "Zac",
+            "Pyke",
+            "Taliyah"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Composer Prodigies",
+      "zh": "作曲馬爾札哈｜重抽",
+      "units": [
+        "Lux",
+        "Braum",
+        "Ekko",
+        "Malzahar",
+        "Alune",
+        "Dr. Mundo",
+        "Baron Nashor"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Composer Prodigies",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Lux",
+            "Braum",
+            "Ekko",
+            "Malzahar",
+            "Alune",
+            "Dr. Mundo",
+            "Baron Nashor"
+          ],
+          "level": 7,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "EDM Swiftstrikers",
+      "zh": "電音連擊｜重抽",
+      "units": [
+        "Yunara",
+        "Ziggs",
+        "Annie",
+        "Jax",
+        "Seraphine",
+        "Tibbers",
+        "Alistar",
+        "Vi"
+      ],
+      "level": 6,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "EDM Swiftstrikers",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Yunara",
+            "Ziggs",
+            "Annie",
+            "Jax",
+            "Seraphine",
+            "Tibbers",
+            "Alistar",
+            "Vi"
+          ],
+          "level": 6,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Gu Feng Hitmaker",
+      "zh": "古風｜速升",
+      "units": [
+        "Alistar",
+        "Alune",
+        "Wukong",
+        "Xayah",
+        "Dr. Mundo",
+        "Janna",
+        "Lee Sin",
+        "Miss Fortune"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Gu Feng Hitmaker",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Alistar",
+            "Alune",
+            "Wukong",
+            "Xayah",
+            "Dr. Mundo",
+            "Janna",
+            "Lee Sin",
+            "Miss Fortune"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Heartsteel",
+      "zh": "心之鋼｜一般",
+      "units": [
+        "Kayn",
+        "Sett",
+        "Ezreal",
+        "K'Sante",
+        "Alune",
+        "Leona",
+        "Yone",
+        "Aphelios"
+      ],
+      "level": null,
+      "strategy": "一般",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Heartsteel",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Kayn",
+            "Sett",
+            "Ezreal",
+            "K'Sante",
+            "Alune",
+            "Leona",
+            "Yone",
+            "Aphelios"
+          ],
+          "level": null,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Heartsteel Managers",
+      "zh": "心之鋼經紀人｜速升",
+      "units": [
+        "Lux",
+        "Ekko",
+        "K'Sante",
+        "Malzahar",
+        "Alune",
+        "Leona",
+        "Aphelios",
+        "Dr. Mundo"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Heartsteel Managers",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Lux",
+            "Ekko",
+            "K'Sante",
+            "Malzahar",
+            "Alune",
+            "Leona",
+            "Aphelios",
+            "Dr. Mundo"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Heartsteel Slayers",
+      "zh": "心之鋼殺手｜速升",
+      "units": [
+        "Kayn",
+        "Camille",
+        "Briar",
+        "K'Sante",
+        "Viego",
+        "Garen",
+        "Yasuo",
+        "Yone"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Heartsteel Slayers",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Kayn",
+            "Camille",
+            "Briar",
+            "K'Sante",
+            "Viego",
+            "Garen",
+            "Yasuo",
+            "Yone"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Illbeats Trickshots",
+      "zh": "達瑞文｜重抽",
+      "units": [
+        "Illaoi",
+        "Braum",
+        "Draven",
+        "Ekko",
+        "Yorick",
+        "Yuumi",
+        "Zac",
+        "Twisted Fate"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Illbeats Trickshots",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Illaoi",
+            "Braum",
+            "Draven",
+            "Ekko",
+            "Yorick",
+            "Yuumi",
+            "Zac",
+            "Twisted Fate"
+          ],
+          "level": 7,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Ionic Spark Hitmakers",
+      "zh": "吉茵珂絲｜速升",
+      "units": [
+        "Elise",
+        "Annie",
+        "Tibbers",
+        "Aurora",
+        "Jinx",
+        "Shyvana",
+        "Gwen",
+        "Miss Fortune"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Ionic Spark Hitmakers",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Elise",
+            "Annie",
+            "Tibbers",
+            "Aurora",
+            "Jinx",
+            "Shyvana",
+            "Gwen",
+            "Miss Fortune"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Ionic Spark Renegades",
+      "zh": "電火花派克｜速升",
+      "units": [
+        "Elise",
+        "Olaf",
+        "Annie",
+        "Swain",
+        "Aurora",
+        "Shyvana",
+        "Gwen",
+        "Pyke"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Ionic Spark Renegades",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Elise",
+            "Olaf",
+            "Annie",
+            "Swain",
+            "Aurora",
+            "Shyvana",
+            "Gwen",
+            "Pyke"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Jazz Hitmakers",
+      "zh": "爵士吉茵珂絲｜速升",
+      "units": [
+        "Annie",
+        "Lucian",
+        "Braum",
+        "Galio",
+        "Jinx",
+        "Mel",
+        "Shyvana",
+        "Yuumi"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Jazz Hitmakers",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Annie",
+            "Lucian",
+            "Braum",
+            "Galio",
+            "Jinx",
+            "Mel",
+            "Shyvana",
+            "Yuumi"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Jazz Swiftstrikers",
+      "zh": "爵士希格斯｜重抽",
+      "units": [
+        "Kobuko",
+        "Sett",
+        "Ziggs",
+        "Swain",
+        "Galio",
+        "Bard",
+        "Shyvana",
+        "Nunu & Willump"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Jazz Swiftstrikers",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Kobuko",
+            "Sett",
+            "Ziggs",
+            "Swain",
+            "Galio",
+            "Bard",
+            "Shyvana",
+            "Nunu & Willump"
+          ],
+          "level": 7,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "KDA Choreographers",
+      "zh": "K/DA 舞者｜速升",
+      "units": [
+        "Lillia",
+        "Gragas",
+        "Evelynn",
+        "Kai'Sa",
+        "Ahri",
+        "Garen",
+        "Leona",
+        "Akali KDA"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "KDA Choreographers",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Lillia",
+            "Gragas",
+            "Evelynn",
+            "Kai'Sa",
+            "Ahri",
+            "Garen",
+            "Leona",
+            "Akali KDA"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "KDA Trickshots",
+      "zh": "K/DA 凱莎｜重抽",
+      "units": [
+        "Lillia",
+        "Gragas",
+        "Samira",
+        "Braum",
+        "Draven",
+        "Kai'Sa",
+        "Leona",
+        "Twisted Fate"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "KDA Trickshots",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Lillia",
+            "Gragas",
+            "Samira",
+            "Braum",
+            "Draven",
+            "Kai'Sa",
+            "Leona",
+            "Twisted Fate"
+          ],
+          "level": 7,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Pentakill",
+      "zh": "五殺樂團｜速升",
+      "units": [
+        "Gnar",
+        "Olaf",
+        "Karthus",
+        "Viego",
+        "Garen",
+        "Kayle",
+        "Yorick",
+        "Mordekaiser"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Pentakill",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Gnar",
+            "Olaf",
+            "Karthus",
+            "Viego",
+            "Garen",
+            "Kayle",
+            "Yorick",
+            "Mordekaiser"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Pentakill Arcanists",
+      "zh": "五殺法師｜重抽",
+      "units": [
+        "Olaf",
+        "Sett",
+        "Annie",
+        "Gragas",
+        "Karthus",
+        "Mel",
+        "Yorick",
+        "Vladimir"
+      ],
+      "level": 6,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Pentakill Arcanists",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Olaf",
+            "Sett",
+            "Annie",
+            "Gragas",
+            "Karthus",
+            "Mel",
+            "Yorick",
+            "Vladimir"
+          ],
+          "level": 6,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Pentakill Trickshots",
+      "zh": "五殺射手｜重抽",
+      "units": [
+        "Gnar",
+        "Braum",
+        "Draven",
+        "Kai'Sa",
+        "Viego",
+        "Yone",
+        "Yorick",
+        "Twisted Fate"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Pentakill Trickshots",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Gnar",
+            "Braum",
+            "Draven",
+            "Kai'Sa",
+            "Viego",
+            "Yone",
+            "Yorick",
+            "Twisted Fate"
+          ],
+          "level": 7,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "R&B Arcanists",
+      "zh": "節奏藍調法師｜速升",
+      "units": [
+        "Annie",
+        "Swain",
+        "Alistar",
+        "Mel",
+        "Thresh",
+        "Yorick",
+        "Rell",
+        "Vladimir"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "R&B Arcanists",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Annie",
+            "Swain",
+            "Alistar",
+            "Mel",
+            "Thresh",
+            "Yorick",
+            "Rell",
+            "Vladimir"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Rock Trickshots",
+      "zh": "搖滾汎｜速升",
+      "units": [
+        "Olaf",
+        "Varus",
+        "Camille",
+        "Swain",
+        "Locke",
+        "Vayne",
+        "Yorick",
+        "Pyke"
+      ],
+      "level": 8,
+      "strategy": "速升",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Rock Trickshots",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Olaf",
+            "Varus",
+            "Camille",
+            "Swain",
+            "Locke",
+            "Vayne",
+            "Yorick",
+            "Pyke"
+          ],
+          "level": 8,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "True Damage Hitmakers",
+      "zh": "真實傷害｜重抽",
+      "units": [
+        "Kennen",
+        "Ekko",
+        "Senna",
+        "Braum",
+        "Leona",
+        "Yasuo",
+        "Akali True Damage",
+        "Miss Fortune"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "True Damage Hitmakers",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Kennen",
+            "Ekko",
+            "Senna",
+            "Braum",
+            "Leona",
+            "Yasuo",
+            "Akali True Damage",
+            "Miss Fortune"
+          ],
+          "level": 7,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "True Damage Renegades",
+      "zh": "真實傷害姬亞娜｜重抽",
+      "units": [
+        "Kennen",
+        "Gragas",
+        "Qiyana",
+        "Evelynn",
+        "Ekko",
+        "K'Sante",
+        "Aurora",
+        "Graves"
+      ],
+      "level": 6,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "True Damage Renegades",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": null,
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Kennen",
+            "Gragas",
+            "Qiyana",
+            "Evelynn",
+            "Ekko",
+            "K'Sante",
+            "Aurora",
+            "Graves"
+          ],
+          "level": 6,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Axe Crescendo",
+      "zh": "歐拉夫英雄海克斯｜重抽",
+      "units": [
+        "Olaf",
+        "Taric",
+        "Annie",
+        "Karthus",
+        "Graves",
+        "Yorick",
+        "Zac",
+        "Vi"
+      ],
+      "level": 5,
+      "strategy": "重抽",
+      "condition": "Axe Crescendo",
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Axe Crescendo",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": "Axe Crescendo",
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Olaf",
+            "Taric",
+            "Annie",
+            "Karthus",
+            "Graves",
+            "Yorick",
+            "Zac",
+            "Vi"
+          ],
+          "level": 5,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Bite Marks",
+      "zh": "英雄海克斯 Bite Marks｜重抽",
+      "units": [
+        "Elise",
+        "Annie",
+        "Swain",
+        "Tibbers",
+        "Aurora",
+        "Jinx",
+        "Shyvana",
+        "Gwen"
+      ],
+      "level": 5,
+      "strategy": "重抽",
+      "condition": "Bite Marks",
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Bite Marks",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": "Bite Marks",
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Elise",
+            "Annie",
+            "Swain",
+            "Tibbers",
+            "Aurora",
+            "Jinx",
+            "Shyvana",
+            "Gwen"
+          ],
+          "level": 5,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Dancin' n' Prancin'",
+      "zh": "莉莉亞英雄海克斯｜重抽",
+      "units": [
+        "Lillia",
+        "Neeko",
+        "Gragas",
+        "Ekko",
+        "Evelynn",
+        "Ahri",
+        "Leona",
+        "Akali KDA"
+      ],
+      "level": 5,
+      "strategy": "重抽",
+      "condition": "Dancin' n' Prancin'",
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Dancin' n' Prancin'",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": "Dancin' n' Prancin'",
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Lillia",
+            "Neeko",
+            "Gragas",
+            "Ekko",
+            "Evelynn",
+            "Ahri",
+            "Leona",
+            "Akali KDA"
+          ],
+          "level": 5,
+          "stats": {}
+        }
+      ],
+      "related": [
+        {
+          "site": "TFT Flow",
+          "url": "https://tftflow.com/tier-list/",
+          "grade": "S+",
+          "condition": "Blighting Jewel；同名英雄海克斯主題",
+          "patch": "19.1c",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "name": "He's Electric",
+      "zh": "凱能英雄海克斯｜重抽",
+      "units": [
+        "Kennen",
+        "Lillia",
+        "Jax",
+        "Nasus",
+        "Ekko",
+        "K'Sante",
+        "Senna",
+        "Leona"
+      ],
+      "level": 5,
+      "strategy": "重抽",
+      "condition": "He's Electric",
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "He's Electric",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": "He's Electric",
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Kennen",
+            "Lillia",
+            "Jax",
+            "Nasus",
+            "Ekko",
+            "K'Sante",
+            "Senna",
+            "Leona"
+          ],
+          "level": 5,
+          "stats": {}
+        }
+      ],
+      "related": [
+        {
+          "site": "Mobalytics",
+          "url": "https://mobalytics.gg/tft/guides/best-tft-comps",
+          "grade": "C",
+          "condition": "同名海克斯攻略；核心 Kennen/Akali/Leona",
+          "patch": "19.1c",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "name": "Lifeguard on Duty",
+      "zh": "雷尼克頓英雄海克斯｜重抽",
+      "units": [
+        "Taric",
+        "Zoe",
+        "Ashe",
+        "Renekton",
+        "Swain",
+        "Graves",
+        "Zac",
+        "Taliyah"
+      ],
+      "level": 6,
+      "strategy": "重抽",
+      "condition": "Lifeguard on Duty",
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Lifeguard on Duty",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": "Lifeguard on Duty",
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Taric",
+            "Zoe",
+            "Ashe",
+            "Renekton",
+            "Swain",
+            "Graves",
+            "Zac",
+            "Taliyah"
+          ],
+          "level": 6,
+          "stats": {}
+        }
+      ],
+      "related": [
+        {
+          "site": "TFT Flow",
+          "url": "https://tftflow.com/tier-list/",
+          "grade": "S+",
+          "condition": "Titanic Hydra；來源為同名英雄海克斯主題",
+          "patch": "19.1c",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "name": "Punch Line",
+      "zh": "賽特英雄海克斯｜重抽",
+      "units": [
+        "Kayn",
+        "Sett",
+        "Ezreal",
+        "K'Sante",
+        "Alune",
+        "Leona",
+        "Yone",
+        "Aphelios"
+      ],
+      "level": 5,
+      "strategy": "重抽",
+      "condition": "Punch Line",
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Punch Line",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": "Punch Line",
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Kayn",
+            "Sett",
+            "Ezreal",
+            "K'Sante",
+            "Alune",
+            "Leona",
+            "Yone",
+            "Aphelios"
+          ],
+          "level": 5,
+          "stats": {}
+        }
+      ],
+      "related": [
+        {
+          "site": "TFT Flow",
+          "url": "https://tftflow.com/tier-list/",
+          "grade": "S+",
+          "condition": "Silvermere Dawn；來源為同名英雄海克斯主題",
+          "patch": "19.1c",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "name": "Tibbers! I Can't See the Stage",
+      "zh": "安妮英雄海克斯｜重抽",
+      "units": [
+        "Elise",
+        "Annie",
+        "K'Sante",
+        "Tibbers",
+        "Aurora",
+        "Jinx",
+        "Shyvana",
+        "Gwen"
+      ],
+      "level": 6,
+      "strategy": "重抽",
+      "condition": "Tibbers! I Can't See the Stage",
+      "source": "https://tftactics.gg/tierlist/team-comps/",
+      "patch": "19.1c",
+      "sources": [
+        {
+          "site": "TFTactics",
+          "name": "Tibbers! I Can't See the Stage",
+          "url": "https://tftactics.gg/tierlist/team-comps/",
+          "patch": "19.1c",
+          "date": "2026-12-13",
+          "grade": "A",
+          "condition": "Tibbers! I Can't See the Stage",
+          "scope": "攻略編輯評級，非統計",
+          "units": [
+            "Elise",
+            "Annie",
+            "K'Sante",
+            "Tibbers",
+            "Aurora",
+            "Jinx",
+            "Shyvana",
+            "Gwen"
+          ],
+          "level": 6,
+          "stats": {}
+        }
+      ]
+    },
+    {
+      "name": "Bodyguard Jax & Seraphine",
+      "zh": "賈克斯／瑟菈紛｜重抽",
+      "units": [
+        "Kennen",
+        "Jax",
+        "Nasus",
+        "Seraphine",
+        "K'Sante",
+        "Vi",
+        "Lillia",
+        "Leona"
+      ],
+      "level": 6,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tactics.tools/team-compositions",
+      "patch": "19.1d",
+      "sources": [
+        {
+          "site": "tactics.tools",
+          "name": "Bodyguard Jax & Seraphine",
+          "url": "https://tactics.tools/team-compositions",
+          "patch": "19.1d",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "鑽石以上；核心及彈性欄合列；網站顯示版本19.1d，未與19.1c合併",
+          "units": [
+            "Kennen",
+            "Jax",
+            "Nasus",
+            "Seraphine",
+            "K'Sante",
+            "Vi",
+            "Lillia",
+            "Leona"
+          ],
+          "level": 6,
+          "stats": {
+            "avg": 4.12,
+            "top": 56.2,
+            "win": 21.3,
+            "pick": 0.49
+          }
+        }
+      ],
+      "avg": 4.12,
+      "top": 56.2,
+      "win": 21.3,
+      "pick": 0.49
+    },
+    {
+      "name": "Trickshot Draven & Kai'Sa",
+      "zh": "達瑞文／凱莎｜重抽",
+      "units": [
+        "Olaf",
+        "Braum",
+        "Draven",
+        "Kai'Sa",
+        "Illaoi",
+        "Swain",
+        "Vayne",
+        "Twisted Fate"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tactics.tools/team-compositions",
+      "patch": "19.1d",
+      "sources": [
+        {
+          "site": "tactics.tools",
+          "name": "Trickshot Draven & Kai'Sa",
+          "url": "https://tactics.tools/team-compositions",
+          "patch": "19.1d",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "鑽石以上；核心及彈性欄合列",
+          "units": [
+            "Olaf",
+            "Braum",
+            "Draven",
+            "Kai'Sa",
+            "Illaoi",
+            "Swain",
+            "Vayne",
+            "Twisted Fate"
+          ],
+          "level": 7,
+          "stats": {
+            "avg": 4.26,
+            "top": 55.1,
+            "win": 15.2,
+            "pick": 0.22
+          }
+        }
+      ],
+      "avg": 4.26,
+      "top": 55.1,
+      "win": 15.2,
+      "pick": 0.22
+    },
+    {
+      "name": "Slayer Amumu & Viego",
+      "zh": "阿姆姆／維爾戈｜重抽",
+      "units": [
+        "Kayn",
+        "Camille",
+        "Amumu",
+        "Briar",
+        "Viego",
+        "Yasuo",
+        "Yone",
+        "K'Sante"
+      ],
+      "level": 7,
+      "strategy": "重抽",
+      "condition": null,
+      "source": "https://tactics.tools/team-compositions",
+      "patch": "19.1d",
+      "sources": [
+        {
+          "site": "tactics.tools",
+          "name": "Slayer Amumu & Viego",
+          "url": "https://tactics.tools/team-compositions",
+          "patch": "19.1d",
+          "date": "2026-12-13",
+          "grade": null,
+          "condition": null,
+          "scope": "鑽石以上；核心及彈性欄合列",
+          "units": [
+            "Kayn",
+            "Camille",
+            "Amumu",
+            "Briar",
+            "Viego",
+            "Yasuo",
+            "Yone",
+            "K'Sante"
+          ],
+          "level": 7,
+          "stats": {
+            "avg": 4.28,
+            "top": 55.6,
+            "win": 11.2,
+            "pick": 0.08
+          }
+        }
+      ],
+      "avg": 4.28,
+      "top": 55.6,
+      "win": 11.2,
+      "pick": 0.08
+    }
+  ],
+  "items": [
+    {
+      "name": "Gargoyle Stoneplate",
+      "zh": "石像鬼磐核",
+      "avg": 4.19,
+      "top": 55.9,
+      "win": 14.6,
+      "games": 9485723,
+      "recipe": [
+        4,
+        5
+      ],
+      "key": "GargoyleStoneplate",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Guinsoo's Rageblade",
+      "zh": "鬼索的狂暴之刃",
+      "avg": 4.23,
+      "top": 55.4,
+      "win": 12.9,
+      "games": 5977704,
+      "recipe": [
+        1,
+        2
+      ],
+      "key": "GuinsoosRageblade",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Spear of Shojin",
+      "zh": "精進之矛",
+      "avg": 4.14,
+      "top": 56.5,
+      "win": 16.8,
+      "games": 5481267,
+      "recipe": [
+        0,
+        3
+      ],
+      "key": "SpearOfShojin",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Jeweled Gauntlet",
+      "zh": "寶石手套",
+      "avg": 4.13,
+      "top": 57,
+      "win": 15.2,
+      "games": 5333428,
+      "recipe": [
+        2,
+        7
+      ],
+      "key": "JeweledGauntlet",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Warmog's Armor",
+      "zh": "好戰者鎧甲",
+      "avg": 4.07,
+      "top": 58.1,
+      "win": 15.2,
+      "games": 5192535,
+      "recipe": [
+        6,
+        6
+      ],
+      "key": "WarmogsArmor",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Spirit Visage",
+      "zh": "振奮盔甲",
+      "avg": 4.1,
+      "top": 57.6,
+      "win": 15.2,
+      "games": 5191673,
+      "recipe": [],
+      "key": "SpiritVisage",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Infinity Edge",
+      "zh": "無盡之刃",
+      "avg": 4.19,
+      "top": 55.8,
+      "win": 14.7,
+      "games": 4689480,
+      "recipe": [
+        0,
+        7
+      ],
+      "key": "InfinityEdge",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Thief's Gloves",
+      "zh": "竊賊手套",
+      "avg": 3.74,
+      "top": 64.2,
+      "win": 19.1,
+      "games": 3220109,
+      "recipe": [
+        7,
+        7
+      ],
+      "key": "ThiefsGloves",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Hand Of Justice",
+      "zh": "正義之手",
+      "avg": 4.02,
+      "top": 59.5,
+      "win": 14.8,
+      "games": 3148473,
+      "recipe": [
+        3,
+        7
+      ],
+      "key": "HandOfJustice",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Edge of Night",
+      "zh": "夜色緣界",
+      "avg": 3.93,
+      "top": 61,
+      "win": 16.2,
+      "games": 2135899,
+      "recipe": [
+        0,
+        4
+      ],
+      "key": "EdgeOfNight",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Red Buff",
+      "zh": "紅 Buff",
+      "avg": 3.94,
+      "top": 60.5,
+      "win": 16.6,
+      "games": 2003841,
+      "recipe": [
+        1,
+        1
+      ],
+      "key": "RedBuff",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Adaptive Helm",
+      "zh": "適性神盔",
+      "avg": 3.89,
+      "top": 61.8,
+      "win": 17.7,
+      "games": 1964069,
+      "recipe": [
+        3,
+        5
+      ],
+      "key": "AdaptiveHelm",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Archangel's Staff",
+      "zh": "大天使之杖",
+      "avg": 4.03,
+      "top": 59,
+      "win": 15.1,
+      "games": 1932949,
+      "recipe": [
+        2,
+        3
+      ],
+      "key": "ArchangelsStaff",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Hextech Gunblade",
+      "zh": "海克斯科技槍刃",
+      "avg": 4.06,
+      "top": 58.3,
+      "win": 15.4,
+      "games": 1811248,
+      "recipe": [
+        0,
+        2
+      ],
+      "key": "HextechGunblade",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Dragon's Claw",
+      "zh": "龍之爪",
+      "avg": 4.04,
+      "top": 59,
+      "win": 15,
+      "games": 1768486,
+      "recipe": [
+        5,
+        5
+      ],
+      "key": "DragonsClaw",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Kraken's Fury",
+      "zh": "海妖之怒",
+      "avg": 4.11,
+      "top": 58,
+      "win": 13.4,
+      "games": 1631654,
+      "recipe": [],
+      "key": "KrakensFury",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Evenshroud",
+      "zh": "薄暮法袍",
+      "avg": 3.94,
+      "top": 60.6,
+      "win": 16.5,
+      "games": 1530125,
+      "recipe": [
+        5,
+        6
+      ],
+      "key": "Evenshroud",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Steadfast Heart",
+      "zh": "堅定之心",
+      "avg": 3.93,
+      "top": 61.2,
+      "win": 16.1,
+      "games": 1468012,
+      "recipe": [
+        4,
+        7
+      ],
+      "key": "SteadfastHeart",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Ionic Spark",
+      "zh": "離子星火",
+      "avg": 4.02,
+      "top": 58.6,
+      "win": 16.6,
+      "games": 1404916,
+      "recipe": [
+        2,
+        5
+      ],
+      "key": "IonicSpark",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Nashor's Tooth",
+      "zh": "納什之牙",
+      "avg": 4.03,
+      "top": 58.9,
+      "win": 15.7,
+      "games": 1399545,
+      "recipe": [
+        1,
+        6
+      ],
+      "key": "NashorsTooth",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Bramble Vest",
+      "zh": "荊棘之甲",
+      "avg": 3.92,
+      "top": 61.5,
+      "win": 15.6,
+      "games": 1313878,
+      "recipe": [
+        4,
+        4
+      ],
+      "key": "BrambleVest",
+      "source": "https://op.gg/tft/meta-trends/item"
+    },
+    {
+      "name": "Quicksilver",
+      "zh": "水銀",
+      "avg": 4.01,
+      "top": 59.2,
+      "win": 15.5,
+      "games": 852359,
+      "recipe": [
+        5,
+        7
+      ],
+      "key": "Quicksilver",
+      "source": "https://op.gg/tft/meta-trends/item"
+    }
+  ],
+  "augments": [
+    {
+      "name": "Branching Out",
+      "grade": "S",
+      "rarity": 1,
+      "stage": "2-1",
+      "desc": "隨機紋章",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Rolling For Days",
+      "grade": "S",
+      "rarity": 1,
+      "stage": "3-2, 4-2",
+      "desc": "免費刷新商店",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "The Drop",
+      "grade": "S",
+      "rarity": 1,
+      "stage": "3-2, 4-2",
+      "desc": "戰鬥中途全隊回復與敵方傷害",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Twin Guardians",
+      "grade": "S",
+      "rarity": 1,
+      "stage": "3-2, 4-2",
+      "desc": "雙前排防禦",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "All That Shimmers",
+      "grade": "S",
+      "rarity": null,
+      "stage": "2-1",
+      "desc": "產金神器",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Baron’s Lair",
+      "grade": "S",
+      "rarity": null,
+      "stage": "3-2, 4-2",
+      "desc": "坦裝及戰鬥後段成長",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Blind Box II",
+      "grade": "S",
+      "rarity": null,
+      "stage": "2-1",
+      "desc": "隨機彩色增幅，扣除金幣",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Calculated Loss",
+      "grade": "S",
+      "rarity": null,
+      "stage": "",
+      "desc": "敗場經濟",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Epic Rolldown",
+      "grade": "S",
+      "rarity": null,
+      "stage": "3-2",
+      "desc": "升至8等獲免費刷新",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Hold the Line",
+      "grade": "S",
+      "rarity": null,
+      "stage": "3-2, 4-2",
+      "desc": "前排與後排站位增益",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Mad Science",
+      "grade": "S",
+      "rarity": null,
+      "stage": "4-2",
+      "desc": "體型變化及戰鬥增益",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Magic Roll",
+      "grade": "S",
+      "rarity": null,
+      "stage": "3-2",
+      "desc": "擲骰獎勵",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Pain into Passion",
+      "grade": "S",
+      "rarity": null,
+      "stage": "2-1",
+      "desc": "True Damage 羈絆",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Prismatic Ticket",
+      "grade": "S",
+      "rarity": 3,
+      "stage": "",
+      "desc": "刷新機會",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "The Drop II",
+      "grade": "S",
+      "rarity": null,
+      "stage": "3-2, 4-2",
+      "desc": "戰鬥中途治療及傷害",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Advanced Loan",
+      "grade": "A",
+      "rarity": null,
+      "stage": "",
+      "desc": "提前獲得金幣",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Cluttered Mind",
+      "grade": "A",
+      "rarity": null,
+      "stage": "2-1",
+      "desc": "滿備戰區經驗值",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Golden Gamble",
+      "grade": "A",
+      "rarity": null,
+      "stage": "2-1",
+      "desc": "隨機裝備獎勵",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Pandora's Bench",
+      "grade": "A",
+      "rarity": 1,
+      "stage": "2-1, 3-2",
+      "desc": "備戰區變換棋子",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Electrocharge II",
+      "grade": "B",
+      "rarity": null,
+      "stage": "",
+      "desc": "受擊範圍傷害",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Epoch",
+      "grade": "B",
+      "rarity": null,
+      "stage": "",
+      "desc": "階段經驗與刷新",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    },
+    {
+      "name": "Hustler",
+      "grade": "C",
+      "rarity": null,
+      "stage": "",
+      "desc": "以固定收入替代利息",
+      "source": "https://seemeta.com/en/tft/set-19/augments"
+    }
+  ]
+}
