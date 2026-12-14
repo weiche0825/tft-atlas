@@ -10,6 +10,7 @@ on:
       - meta.json
       - catalog.json
       - update.py
+      - riot.txt
       - .github/workflows/daily.yml
 permissions:
   contents: write
@@ -51,6 +52,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html meta.json _site/
+          if [ -f riot.txt ]; then cp riot.txt _site/; fi
           if [ -f catalog.json ]; then cp catalog.json _site/; fi
       - uses: actions/upload-pages-artifact@v3
         with:
