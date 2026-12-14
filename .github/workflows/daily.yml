@@ -1,0 +1,67 @@
+name: TFT daily update and deploy
+on:
+  schedule:
+    - cron: '0 2 * * *' # 10:00 Asia/Taipei; GitHub may delay scheduled runs
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - meta.json
+      - catalog.json
+      - update.py
+      - .github/workflows/daily.yml
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: tft-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        if: github.event_name != 'push'
+        with:
+          python-version: '3.12'
+      - name: Refresh catalog and optional authorized statistics
+        if: github.event_name != 'push'
+        env:
+          TFT_AUTHORIZED_META_URL: ${{ secrets.TFT_AUTHORIZED_META_URL }}
+          TFT_AUTHORIZED_META_URLS: ${{ secrets.TFT_AUTHORIZED_META_URLS }}
+        run: python update.py
+      - name: Save validated data to repository
+        if: github.event_name != 'push'
+        run: |
+          git config user.name 'tft-atlas-bot'
+          git config user.email 'tft-atlas-bot@users.noreply.github.com'
+          for f in catalog.json meta.json catalog.previous.json meta.previous.json; do
+            if [ -f "$f" ]; then git add -- "$f"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh TFT data'
+            git push
+          fi
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Prepare public website
+        run: |
+          mkdir -p _site
+          cp index.html meta.json _site/
+          if [ -f catalog.json ]; then cp catalog.json _site/; fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
